@@ -1,12 +1,12 @@
 # Dernière collecte
 
 ```
-  "flux_ok": 36,
-  "flux_en_erreur": [],
+    "senat (fetch failed : ETIMEDOUT) https://www.senat.fr/rss/rapports.rss"
+  ],
   "refus": {},
-  "articles_lus": 578,
-  "nouveaux": 1,
-  "sujets_crees": 1,
+  "articles_lus": 512,
+  "nouveaux": 4,
+  "sujets_crees": 4,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":1,"details":0,"echecs":0,"appels":1,"utilisation_du_jour":{"gemini-3.5-flash-lite":1}}
-En direct : 1 annonce(s) à l'accueil : "Les classes moyennes devront payer plus pour transmettre leur assurance vie": un amendement adopté au Sénat pourrait alourdir la fiscalité de 10.500 euros par bénéficiaire (2 sources).
-Faits les plus repris (12 h) : Le Black Friday Amazon continue ses promotions délirantes : cette tondeuse Philips One Blade est à prix sacrifié — 2 sources, note 1 ; Le Rwanda planifie une académie de sports mécaniques et parie sur la Formule 1 pour l'emploi — 1 sources, note 1 ; Scheckter exhorte le gouvernement à soutenir la Formule 1 en Afrique du Sud (Vidéo) — 1 sources, note 1 ; Fraude sur Airbnb : enquête sur les milliers d’annonces illégales que la plateforme laisse prospérer — 1 sources, note 2 ; Arnaques bancaires : à quelles conditions les victimes sont-elles remboursées ? — 1 sources, note 3
+Bilan IA : {"classes":4,"details":2,"echecs":0,"appels":3,"utilisation_du_jour":{"gemini-3.5-flash-lite":3}}
+En direct : 0 annonce(s) à l'accueil.
+Faits les plus repris (12 h) : « Grand fan de Modi » : Trump fait l'éloge du Premier ministre indien pour son économie après l'avoir qualifiée de « morte » l'année dernière — 1 sources, note 2 ; Les importations chinoises de GNL en passe de chuter en novembre en raison de prix élevés — 1 sources, note 3 ; Le long boom du solaire confronté à une épreuve alors que la croissance chinoise s'effondre — 1 sources, note 3 ; Prabowo en Indonésie affirme qu'un ancien chef de la police a voulu le tuer — 1 sources, note 1 ; Le blé progresse alors que de nouvelles attaques en mer Noire augmentent les risques d'expédition — 1 sources, note 3
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
