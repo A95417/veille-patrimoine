@@ -25,7 +25,7 @@ export function analyser(html, annee, url) {
 }
 
 async function principal() {
-  const heure = Number(new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "numeric" }).format(new Date()));
+  const heure = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
   if (!ESSAI && process.env.CALENDRIER_FORCER !== "oui" && (heure !== 9 || new Date().getUTCMinutes() >= 20)) { console.log("Calendrier : pas l'heure, rien à faire."); return; }
   const tous = [];
   const d = new Date();
