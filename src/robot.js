@@ -109,6 +109,12 @@ export async function routeRobot(request, env, chemin) {
 
   // 4) Nettoyage : on ne garde que 3 mois.
   if (chemin === "/api/robot/nettoyer" && request.method === "POST") {
+    // Ce ménage relit des tables entières (sujets, articles, recherche) : une fois par jour suffit,
+    // sinon il épuise le quota gratuit de lectures quotidiennes de D1 (appelé à chaque passage du robot).
+    const dernier = await db.prepare("SELECT maj_le FROM etat WHERE cle = 'nettoyage'").first();
+    if (dernier && Date.now() - new Date(dernier.maj_le) < 20 * 3600e3)
+      return json({ ok: true, deja_fait: dernier.maj_le, articles_supprimes: 0, sujets_supprimes: 0 });
+    await db.prepare("INSERT OR REPLACE INTO etat (cle, valeur, maj_le) VALUES ('nettoyage', '', ?)").bind(new Date().toISOString()).run();
     const limite = new Date(Date.now() - RETENTION_JOURS * 86400 * 1000).toISOString();
     // Les sujets mis dans « Ma sélection » par au moins un utilisateur sont conservés (avec leurs articles).
     const r1 = await db.prepare("DELETE FROM articles WHERE publie_le < ? AND sujet_id NOT IN (SELECT sujet_id FROM favoris)").bind(limite).run();
