@@ -1,12 +1,12 @@
 # Dernière collecte
 
 ```
-  "flux_ok": 36,
-  "flux_en_erreur": [],
-  "refus": {},
+  "refus": {
+    "https://www.franceinfo.fr/economie.rss": "2026-12-07T16:30:10.124Z"
+  },
   "articles_lus": 573,
-  "nouveaux": 10,
-  "sujets_crees": 10,
+  "nouveaux": 3,
+  "sujets_crees": 3,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":10,"details":5,"echecs":0,"appels":6,"utilisation_du_jour":{"gemini-3.5-flash-lite":6}}
-En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : «Certains ont du mal à prononcer mon nom», raille Raphaël Glucksmann lors de son premier meeting à Paris, visant Jean-Luc Mélenchon — 3 sources, note 2→3 ; OpenAI et Anthropic ont-ils révélé un secret de la NSA sur le trafic Internet chiffré ? — 2 sources, note 3 ; La nouvelle journée de négociation de Wall Street commence lundi matin en Asie — 2 sources, note 3 ; La banque britannique Lloyds Bank rejoint le registre des actifs cryptographiques de la FCA — 1 sources, note 3 ; L'Inde boit autant de vin en un an que la France en 8 jours: alors que les bouteilles y coûtent jusqu'à 10 fois plus cher, le ministre du Commerce s'envole pour New Delhi avant un accord très attendu — 1 sources, note 2
+Bilan IA : {"classes":0,"details":0,"echecs":4,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":1,"gemini-3.1-flash-lite":1}}
+En direct : 1 annonce(s) à l'accueil : BCE: une hausse des taux "probablement nécessaire" en décembre, estime le gouverneur de la Banque de France (2 sources).
+Faits les plus repris (12 h) : China’s November imports grow at fastest pace in over five years, outpacing exports for second month — 2 sources, note 0 ; Le directeur scientifique d'Eli Lilly s'exprime sur le nouveau traitement contre l'obésité, la R&D et le pipeline de médicaments — 2 sources, note 3 ; Les négociations de fusion entre SpaceX et Tesla, les deux groupes phares d'Elon Musk, échouent — 2 sources, note 3 ; Il est trop tôt pour une intervention de la Cour suprême, selon Kalshi, qui cite les réglementations de la CFTC — 2 sources, note 3 ; DIRECT. Présidentielle 2027 : les principaux candidats, dont Marine Le Pen et Jean-Luc Mélenchon, passent un grand oral sur leur rapport à la presse — 2 sources, note 2
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
