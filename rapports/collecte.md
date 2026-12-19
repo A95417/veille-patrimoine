@@ -1,12 +1,12 @@
 # Dernière collecte
 
 ```
-    "https://www.agefi.fr/index.rss": "2026-12-17T09:18:22.238Z",
-    "https://www.franceinfo.fr/economie.rss": "2026-12-18T00:48:48.668Z"
-  },
-  "articles_lus": 434,
-  "nouveaux": 0,
-  "sujets_crees": 0,
+  "flux_ok": 36,
+  "flux_en_erreur": [],
+  "refus": {},
+  "articles_lus": 578,
+  "nouveaux": 3,
+  "sujets_crees": 3,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":0,"details":1,"echecs":0,"appels":1,"utilisation_du_jour":{"gemini-3.5-flash-lite":1}}
-En direct : 4 annonce(s) à l'accueil : Le Sénat américain s’interroge sur le rôle du ministre du Commerce Howard Lutnick dans l’affaire Nvidia (6 sources) ; À quoi s'attendre de la décision cruciale de la Banque d'Angleterre aujourd'hui (4 sources) ; SNCF : des «dégâts très importants» sur 200 km de voies sur le Paris-Toulouse, déclare Jean Castex (4 sources) ; Avant de tourner la page Christine Lagarde, probable dernier tour de vis monétaire à la BCE ce jeudi (2 sources).
-Faits les plus repris (12 h) : SNCF : des «dégâts très importants» sur 200 km de voies sur le Paris-Toulouse, déclare Jean Castex — 4 sources, note 2→3 ; Le Sénat américain s’interroge sur le rôle du ministre du Commerce Howard Lutnick dans l’affaire Nvidia — 3 sources, note 3→4 ; Les prévisions de résultats exceptionnels de Micron appartiendraient au passé, et son action subit la pression — 2 sources, note 3 ; Le commerce de momentum est terminé, il faut adopter une approche tactique sur les actions, selon Caron de Morgan Stanley — 2 sources, note 3 ; Comment les managers peuvent coacher leurs équipes face à l'impact de l'IA sur l'emploi — 1 sources, note 2
+Bilan IA : {"classes":3,"details":0,"echecs":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+En direct : 3 annonce(s) à l'accueil : Abattement fiscal des retraités, allocations chômage, surtaxe des grandes entreprises... Voici ce qui va changer en 2027 avec l'adoption définitive des budgets de l'État et de la Sécurité sociale (2 sources) ; La Banque du Japon relève ses taux à un niveau record sur 30 ans (2 sources) ; EN DIRECT - Budget 2027 : Sébastien Lecornu face aux ultimes motions de censure, l’adoption définitive des textes en passe d’être entérinée (2 sources).
+Faits les plus repris (12 h) : Un soldat reconnu coupable de fraude électronique dans l'affaire des paris sur Maduro — 3 sources, note 3→4 ; Anthropic bondit de 12 % pour clôturer au-dessus de 2 000 milliards de dollars de capitalisation boursière pour la première fois — 2 sources, note 3 ; Abattement fiscal des retraités, allocations chômage, surtaxe des grandes entreprises... Voici ce qui va changer en 2027 avec l'adoption définitive des budgets de l'État et de la Sécurité sociale — 2 sources, note 5 ; Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés — 2 sources, note 2 ; Au cœur du scandale Nvidia, Megaspeed Indonésie placée sur liste noire par les États-Unis — 2 sources, note 3
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
