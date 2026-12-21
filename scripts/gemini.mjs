@@ -61,7 +61,7 @@ export async function generer(modele, consignes, contenu, schema) {
     }
     if (r.status >= 500 && essai === 1) { await pause(5000); continue; }
     const t = await r.text();
-    if (!r.ok) throw new Error(`Gemini ${modele} HTTP ${r.status} : ${t.slice(0, 300)}`);
+    if (!r.ok) throw Object.assign(new Error(`Gemini ${modele} HTTP ${r.status} : ${t.slice(0, 300)}`), { statut: r.status });
     const d = JSON.parse(t);
     const texte = d.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
     if (!texte) throw new Error(`Réponse vide (${d.candidates?.[0]?.finishReason || d.promptFeedback?.blockReason || "?"})`);

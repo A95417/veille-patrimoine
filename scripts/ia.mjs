@@ -122,12 +122,13 @@ export function creerGestionnaire(modeles, compteurs) {
   const debut = Date.now();
   const epuise = new Set();
   const ajouts = {};
-  let appels = 0;
+  let appels = 0, surcharges = 0;
   const utilise = (m) => (compteurs[m] || 0) + (ajouts[m] || 0);
   const plafond = (m) => (m === modeles.fort ? LIMITES.fort.par_jour - RESERVE_FORT_BRIEF : LIMITES.lite.par_jour);
   const dispo = (m) => m && !epuise.has(m) && utilise(m) < plafond(m);
   return {
     get appels() { return appels; },
+    get surcharges() { return surcharges; },
     ajouts,
     // Renvoie le modèle à utiliser, ou null s'il n'y a plus de quota.
     choisir(prefereFort) {
@@ -146,7 +147,17 @@ export function creerGestionnaire(modeles, compteurs) {
       dernierAppel[modele] = Date.now();
       appels++;
       ajouts[modele] = (ajouts[modele] || 0) + 1;
-      const r = await generer(modele, consignes, contenu, schema);
+      let r;
+      try {
+        r = await generer(modele, consignes, contenu, schema);
+      } catch (e) {
+        // Surcharge passagère de Google (503) : ce n'est pas la faute de l'article, on ne compte donc pas d'essai raté
+        // (abandon après 3). On passe au modèle suivant ; s'il n'y en a plus, le reste attend le prochain passage.
+        if (e.statut !== 503) throw e;
+        surcharges++;
+        console.log(`Surcharge passagère de ${modele} (503) : modèle mis de côté pour ce passage.`);
+        r = { quota: true };
+      }
       if (r.quota) epuise.add(modele);
       return r;
     },
@@ -166,7 +177,7 @@ export async function traiter() {
   } finally {
     // Toujours enregistrer la consommation, même en cas d'erreur.
     await appelSite("/api/robot/ia/quota", "POST", { ajouts: g.ajouts });
-    console.log("Bilan IA :", JSON.stringify({ ...bilan, appels: g.appels, utilisation_du_jour: g.ajouts }));
+    console.log("Bilan IA :", JSON.stringify({ ...bilan, surcharges: g.surcharges, appels: g.appels, utilisation_du_jour: g.ajouts }));
     await enDirect();
   }
   return bilan;
