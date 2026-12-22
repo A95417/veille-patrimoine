@@ -1,12 +1,11 @@
 # Dernière collecte
 
 ```
-  "refus": {
-    "https://www.franceinfo.fr/economie.rss": "2026-12-21T05:18:58.981Z"
+    "https://www.lerevenu.com/rss.xml": "2026-12-21T10:03:28.765Z"
   },
-  "articles_lus": 512,
-  "nouveaux": 6,
-  "sujets_crees": 6,
+  "articles_lus": 435,
+  "nouveaux": 3,
+  "sujets_crees": 3,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +13,10 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":6,"details":1,"echecs":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+Surcharge passagère de gemini-3.5-flash-lite (503) : modèle mis de côté pour ce passage.
+Bilan IA : {"classes":3,"details":1,"echecs":0,"surcharges":1,"appels":3,"utilisation_du_jour":{"gemini-3.5-flash-lite":1,"gemini-3.1-flash-lite":2}}
 En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Le piratage du Crédit Mutuel Arkéa réévalué à 220 millions d’euros — 2 sources, note 3 ; L'offre de bitcoins exposée au risque quantique a chuté de 1,56 million de BTC en un mois — 1 sources, note 3 ; Rubio confirme que les États-Unis ne sont pas près de résoudre la guerre en Iran alors que les attaques dans le détroit d'Ormuz se poursuivent — 1 sources, note 2 ; Le chèque est-il un moyen de paiement en voie de disparition ? — 1 sources, note 2 ; « La Poste constitue un lien social, parfois le dernier, pour des personnes isolées ou défavorisées » — 1 sources, note 2
+Faits les plus repris (12 h) : Les marchés de prédiction font face à un premier projet de loi de politique générale au Congrès américain, interdisant les paris sur la mort — 3 sources, note 4 ; Le Sénat approuve des projets de loi sur le contrôle des exportations de puces dans un contexte de scandale Nvidia et les transmet à la Chambre — 2 sources, note 3 ; Les soldes d'hiver 2027 prolongés d'une semaine, annonce le Premier ministre Sébastien Lecornu — 2 sources, note 2 ; Epargne-retraite : le PER, une protection en cas d’accident de la vie — 1 sources, note 3 ; Les patients humains en Chine stimulent le développement mondial des médicaments — 1 sources, note 2
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
