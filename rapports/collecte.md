@@ -1,12 +1,12 @@
 # Dernière collecte
 
 ```
-    "https://www.agefi.fr/index.rss": "2026-12-21T10:03:28.765Z",
-    "https://www.lerevenu.com/rss.xml": "2026-12-21T10:03:28.765Z"
-  },
-  "articles_lus": 434,
-  "nouveaux": 6,
-  "sujets_crees": 6,
+  "flux_ok": 36,
+  "flux_en_erreur": [],
+  "refus": {},
+  "articles_lus": 556,
+  "nouveaux": 10,
+  "sujets_crees": 10,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":6,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
-En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Les marchés de prédiction font face à un premier projet de loi de politique générale au Congrès américain, interdisant les paris sur la mort — 3 sources, note 4 ; Le Sénat approuve des projets de loi sur le contrôle des exportations de puces dans un contexte de scandale Nvidia et les transmet à la Chambre — 2 sources, note 3 ; Les soldes d'hiver 2027 prolongés d'une semaine, annonce le Premier ministre Sébastien Lecornu — 2 sources, note 2 ; Le Sénégal attendait ce feu vert depuis deux ans: le FMI approuve une aide de 2 milliards de dollars pour sortir le pays de la crise de la dette — 1 sources, note 2 ; « Des chefs qui ne savent ni écouter leur équipe ni donner envie de travailler » : la désillusion des jeunes actifs devant l’incompétence de leur manageur — 1 sources, note 2
+Bilan IA : {"classes":10,"details":4,"echecs":0,"surcharges":0,"appels":5,"utilisation_du_jour":{"gemini-3.5-flash-lite":5}}
+En direct : 1 annonce(s) à l'accueil : SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables (5 sources).
+Faits les plus repris (12 h) : SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables — 4 sources, note 3→4 ; Grand Paris Express : la mise en service de la ligne 18 désormais espérée «au premier trimestre 2027» — 3 sources, note 2→3 ; Le Premier ministre israélien Gadi Eisenkot en Floride pour une première rencontre avec le président Donald Trump — 2 sources, note 2 ; Le PIB de l'Ukraine sera dans le rouge en 2026 et son inflation proche des 10 % en 2027 : le FMI débloque 1,6 milliard de dollars pour soutenir l'économie du pays — 2 sources, note 3 ; PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel — 1 sources, note 3
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
