@@ -4,9 +4,9 @@
   "refus": {
     "https://www.franceinfo.fr/economie.rss": "2026-12-24T21:48:46.908Z"
   },
-  "articles_lus": 461,
-  "nouveaux": 1,
-  "sujets_crees": 1,
+  "articles_lus": 462,
+  "nouveaux": 3,
+  "sujets_crees": 3,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":1,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+Bilan IA : {"classes":3,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
 En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre — 2 sources, note 2 ; Tickets restaurant : une utilisation définitive en supermarché et un plafond plus avantageux au restaurant — 1 sources, note 3 ; Le déficit commercial et la croissance des importations de la Thaïlande atteignent des records en raison du boom de l'IA — 1 sources, note 1 ; Le cuivre fait face à un déficit d'investissement minier de 332 milliards de dollars malgré la baisse des prix — 1 sources, note 3 ; Le gouvernement japonais approuve un budget record de 937 milliards de dollars pour l'exercice 2027 — 1 sources, note 2
+Faits les plus repris (12 h) : Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre — 2 sources, note 2 ; Les actions chinoises effacent le rallye déclenché par une rare promesse de la mi-journée des autorités — 1 sources, note 3 ; Certains fans sont prêts à la boycotter: la nouvelle série Harry Potter pourrait rapporter jusqu'à 50 millions de dollars par saison à J.K. Rowling, critiquée pour son militantisme transphobe — 1 sources, note 2 ; Tickets restaurant : une utilisation définitive en supermarché et un plafond plus avantageux au restaurant — 1 sources, note 3 ; Le Japon va payer 50 % de plus pour héberger les troupes américaines jusqu'en 2032 — 1 sources, note 2
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
