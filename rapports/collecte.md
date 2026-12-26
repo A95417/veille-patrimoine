@@ -2,11 +2,11 @@
 
 ```
   "refus": {
-    "https://www.franceinfo.fr/economie.rss": "2026-12-24T21:48:46.908Z"
+    "https://www.franceinfo.fr/economie.rss": "2026-12-26T01:48:33.120Z"
   },
-  "articles_lus": 462,
-  "nouveaux": 3,
-  "sujets_crees": 3,
+  "articles_lus": 417,
+  "nouveaux": 1,
+  "sujets_crees": 1,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":3,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+Bilan IA : {"classes":1,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
 En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre — 2 sources, note 2 ; Les actions chinoises effacent le rallye déclenché par une rare promesse de la mi-journée des autorités — 1 sources, note 3 ; Certains fans sont prêts à la boycotter: la nouvelle série Harry Potter pourrait rapporter jusqu'à 50 millions de dollars par saison à J.K. Rowling, critiquée pour son militantisme transphobe — 1 sources, note 2 ; Tickets restaurant : une utilisation définitive en supermarché et un plafond plus avantageux au restaurant — 1 sources, note 3 ; Le Japon va payer 50 % de plus pour héberger les troupes américaines jusqu'en 2032 — 1 sources, note 2
+Faits les plus repris (12 h) : Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire — 2 sources, note 4 ; ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses — 1 sources, note 3 ; La Chine prévoit des contrôles sur les capacités de production d'énergie solaire et de batteries en 2027 — 1 sources, note 3 ; Le choix du cabinet du roi de Malaisie exclut Zahid, selon Anwar : Bernama — 1 sources, note 1 ; La plus grande compagnie d'électricité du Japon a vendu son activité de minage de bitcoin. Une source chaude pourrait lui offrir une seconde vie. — 1 sources, note 2
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
