@@ -1,12 +1,12 @@
 # Dernière collecte
 
 ```
-    "amf (HTTP 503) https://www.amf-france.org/fr/flux-rss/display/30"
-  ],
-  "refus": {},
-  "articles_lus": 434,
-  "nouveaux": 0,
-  "sujets_crees": 0,
+  "refus": {
+    "https://www.franceinfo.fr/economie.rss": "2026-12-27T10:03:40.410Z"
+  },
+  "articles_lus": 422,
+  "nouveaux": 3,
+  "sujets_crees": 3,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":0,"details":0,"echecs":0,"surcharges":0,"appels":0,"utilisation_du_jour":{}}
+Bilan IA : {"classes":3,"details":2,"echecs":0,"surcharges":0,"appels":3,"utilisation_du_jour":{"gemini-3.5-flash-lite":3}}
 En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Un ministre du Botswana s'exprime sur De Beers et les perspectives du diamant — 1 sources, note 2 ; Tic tac tic tac, plus que quelques jours pour profiter de l'offre de bienvenue sur le contrat d'assurance vie Altaprofits Vie, jusqu'à 1 000 euros offerts sous conditions jusqu'au 31/12/2026 — 1 sources, note 3 ; La BOK retire toute référence à l'orientation des taux dans sa déclaration annuelle — 1 sources, note 3 ; De la Espriella, en Colombie, vise une réduction de 40 % des dépenses publiques — 1 sources, note 2 ; Dès le 1er janvier, votre assurance habitation et auto financera les dégâts des émeutes : ce que prévoit le décret — 1 sources, note 4
+Faits les plus repris (12 h) : Singapour devient le premier pays à inculper Megaspeed dans le scandale des puces Nvidia — 2 sources, note 2 ; Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire — 2 sources, note 2 ; Donald Trump a rencontré Xi Jinping quatre fois en 2026 mais n'en a rien tiré d'avantageux: les droits de douane américains n'ont pas permis de freiner la Chine qui aborde 2027 en position de force — 1 sources, note 2 ; Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres — 1 sources, note 2 ; TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir — 1 sources, note 3
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
