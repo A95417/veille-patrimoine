@@ -2,11 +2,11 @@
 
 ```
   "refus": {
-    "https://www.franceinfo.fr/economie.rss": "2026-12-29T08:48:49.676Z"
+    "https://www.franceinfo.fr/economie.rss": "2026-12-30T22:04:08.971Z"
   },
-  "articles_lus": 368,
-  "nouveaux": 8,
-  "sujets_crees": 8,
+  "articles_lus": 383,
+  "nouveaux": 4,
+  "sujets_crees": 4,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -14,9 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Bilan IA : {"classes":8,"details":3,"echecs":0,"surcharges":0,"appels":4,"utilisation_du_jour":{"gemini-3.5-flash-lite":4}}
-En direct : 0 annonce(s) à l'accueil.
-Faits les plus repris (12 h) : Il avait été l’un des très rares à anticiper la crise financière de 2008: l’anthropologue et économiste Paul Jorion est mort à l’âge de 80 ans — 2 sources, note 2 ; Un tribunal suspend le trading de contrats à terme perpétuels sur actions individuelles sur Kalshi et Coinbase — 2 sources, note 3 ; Elle l'a souvent moquée, maintenant elle veut s'en inspirer: l'Italie du Nord veut prendre exemple sur la politique industrielle de l'Italie du Sud, une région pourtant plus pauvre et moins développée — 1 sources, note 2 ; Le président du Panama rejette la remarque de Trump sur le canal — 1 sources, note 2 ; 21Shares ferme ses ETF dogecoin, ether et SOL alors qu'elle réduit l'essentiel de sa gamme américaine — 1 sources, note 3
+Bilan IA : {"classes":4,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+En direct : 2 annonce(s) à l'accueil : Le Conseil constitutionnel valide l'essentiel des budgets de l'État et de la Sécurité sociale (3 sources) ; Crédit immobilier : le taux maximum que les banques pourront vous appliquer dès le 1er janvier vient d'être fixé (2 sources).
+Faits les plus repris (12 h) : Le Conseil constitutionnel valide l'essentiel des budgets de l'État et de la Sécurité sociale — 3 sources, note 5 ; L'héritier d'Hermès s'estimait dépossédé de 14 milliards d'euros d'actions: LVMH et Nicolas Puech ont conclu un accord mettant fin à leur litige — 2 sources, note 3 ; Bientôt du "Munster" ou du "Gruyère" made in USA ? La ministre de l'Agriculture dénonce une "offensive claire" des États-Unis sur les appellations alimentaires — 2 sources, note 2 ; SpaceX : Elon Musk veut déployer 605 satellites autour de la Lune — 2 sources, note 2 ; Médicaments, analyses : dès vendredi, la Sécu ne remboursera plus les ordonnances des médecins non conventionnés — 2 sources, note 4
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
