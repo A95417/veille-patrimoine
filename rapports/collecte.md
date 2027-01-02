@@ -1,10 +1,12 @@
 # Dernière collecte
 
 ```
+  "refus": {
+    "https://journalducoin.com/feed/": "2027-01-01T08:18:54.878Z"
   },
-  "articles_lus": 354,
-  "nouveaux": 2,
-  "sujets_crees": 2,
+  "articles_lus": 392,
+  "nouveaux": 1,
+  "sujets_crees": 1,
   "supprimes_3_mois": 0
 }
 Modèles retenus : {
@@ -12,11 +14,9 @@ Modèles retenus : {
   relais: 'gemini-3.1-flash-lite',
   fort: 'gemini-3.8-flash'
 }
-Surcharge passagère de gemini-3.8-flash (503) : modèle mis de côté pour ce passage.
-Bilan IA : {"classes":2,"details":0,"echecs":0,"surcharges":1,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":1,"gemini-3.8-flash":1}}
-En direct : 2 annonce(s) à l'accueil, dont 1 nouvelle(s) : Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles du cumul emploi-retraite... Tout ce qui change au 1er janvier (3 sources) ; La France aura un budget au 1er janvier: le budget 2027 promulgué au Journal officiel (3 sources).
-En direct : notification envoyée à 0/0 appareil(s).
-Faits les plus repris (12 h) : Trump relève à 35 % les droits de douane sur les voitures et pièces automobiles canadiennes, rallumant la guerre commerciale — 2 sources, note 3 ; Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles du cumul emploi-retraite... Tout ce qui change au 1er janvier — 1 sources, note 5 ; Croissance stable ou atterrissage brutal ? Les prévisions des analystes de la City et de Wall Street pour 2027 — 1 sources, note 3 ; Chez Airbus, il ne fait pas bon parler de réchauffement climatique — 1 sources, note 2 ; Un tribunal chinois déclare la principale unité onshore d'Evergrande en faillite — 1 sources, note 3
+Bilan IA : {"classes":1,"details":1,"echecs":0,"surcharges":0,"appels":2,"utilisation_du_jour":{"gemini-3.5-flash-lite":2}}
+En direct : 2 annonce(s) à l'accueil : Les prix du pétrole montent, le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes sur l'Iran (4 sources) ; Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles du cumul emploi-retraite... Tout ce qui change au 1er janvier (2 sources).
+Faits les plus repris (12 h) : Les prix du pétrole montent, le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes sur l'Iran — 4 sources, note 3→4 ; Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie — 2 sources, note 2 ; Le transfert sans frais, un atout-clé du PER à exploiter — 1 sources, note 3 ; Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate — 1 sources, note 2 ; "Je m'auto-assure, c'est à ma charge" : de plus en plus de Français sans mutuelle — 1 sources, note 3
 Marchés : clôtures déjà relevées ce matin, rien à faire.
 Taux : pas l'heure (relevé vers 9 h), rien à faire.
 Calendrier : pas l'heure, rien à faire.
